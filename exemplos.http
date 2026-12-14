@@ -1,0 +1,33 @@
+### Listar cursos
+GET http://localhost:3000/cursos
+
+### Filtrar por area
+GET http://localhost:3000/cursos?area=Tecnologia
+
+### Buscar um curso
+GET http://localhost:3000/cursos/1
+
+### Criar curso
+POST http://localhost:3000/cursos
+Content-Type: application/json
+
+{
+  "titulo": "Python para Professores",
+  "area": "Tecnologia",
+  "cargaHoraria": 20,
+  "modalidade": "online"
+}
+
+### Atualizar curso
+PUT http://localhost:3000/cursos/1
+Content-Type: application/json
+
+{
+  "titulo": "Desenvolvimento de Sistemas",
+  "area": "Tecnologia",
+  "cargaHoraria": 1200,
+  "modalidade": "hibrido"
+}
+
+### Remover curso
+DELETE http://localhost:3000/cursos/2
